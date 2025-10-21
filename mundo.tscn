@@ -1,0 +1,68 @@
+[gd_scene load_steps=9 format=3 uid="uid://b42nncbe04t61"]
+
+[ext_resource type="PackedScene" uid="uid://cm4qp30j2b3iu" path="res://auto.tscn" id="1_6ba58"]
+[ext_resource type="PackedScene" uid="uid://cyjcra1ldce2x" path="res://src/assets/Models/FBX format/gate.fbx" id="2_lgngo"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_lgngo"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_fw4w5"]
+sky_material = SubResource("ProceduralSkyMaterial_lgngo")
+
+[sub_resource type="Environment" id="Environment_otwa2"]
+background_mode = 2
+sky = SubResource("Sky_fw4w5")
+tonemap_mode = 2
+glow_enabled = true
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_aou4a"]
+size = Vector3(1000, 1, 1000)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5ckkb"]
+albedo_color = Color(0.9254902, 1, 0.43137255, 1)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_2hh7m"]
+material = SubResource("StandardMaterial3D_5ckkb")
+size = Vector2(1000, 1000)
+
+[node name="Mundo" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_otwa2")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+shadow_enabled = true
+
+[node name="StaticBody3D" type="StaticBody3D" parent="."]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02342987, 0)
+shape = SubResource("BoxShape3D_aou4a")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.16367388, -0.09653044, 0.060338497)
+mesh = SubResource("PlaneMesh_2hh7m")
+
+[node name="Auto" parent="." instance=ExtResource("1_6ba58")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1012316, 0)
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(0.14780878, -0.35039935, 0.92486376, 0, 0.9351352, 0.35429087, -0.989016, -0.0523673, 0.1382212, 11.084045, 3.7425613, 4.0101852)
+fov = 96.19559
+
+[node name="gate" parent="." instance=ExtResource("2_lgngo")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0.7336769, 0.5234299, 7.589244)
+
+[node name="gate2" parent="." instance=ExtResource("2_lgngo")]
+transform = Transform3D(1.442892, 0, -1.3849415, 0, 2, 0, 1.3849415, 0, 1.442892, -3.9334478, 0.5234299, 16.227324)
+
+[node name="gate3" parent="." instance=ExtResource("2_lgngo")]
+transform = Transform3D(-1.2529631, 0, -1.5588726, 0, 2, 0, 1.5588726, 0, -1.2529631, -13.455805, 0.5234299, 16.192038)
+
+[node name="gate4" parent="." instance=ExtResource("2_lgngo")]
+transform = Transform3D(-1.9986541, 0, 0.07335743, 0, 2, 0, -0.07335743, 0, -1.9986541, -13.455805, 0.5234299, 3.1779633)
+
+[node name="gate5" parent="." instance=ExtResource("2_lgngo")]
+transform = Transform3D(-1.3465409, 0, 1.4787924, 0, 2, 0, -1.4787924, 0, -1.3465409, -4.8245344, 0.5234299, -1.460504)

@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://17n5o33r81qf"
+path="res://.godot/imported/track-striped-wide-straight-skew-right.obj-7c2d4bf8729ba3154f62405037c24e78.mesh"
+
+[deps]
+
+files=["res://.godot/imported/track-striped-wide-straight-skew-right.obj-7c2d4bf8729ba3154f62405037c24e78.mesh"]
+
+source_file="res://src/assets/Models/OBJ format/track-striped-wide-straight-skew-right.obj"
+dest_files=["res://.godot/imported/track-striped-wide-straight-skew-right.obj-7c2d4bf8729ba3154f62405037c24e78.mesh", "res://.godot/imported/track-striped-wide-straight-skew-right.obj-7c2d4bf8729ba3154f62405037c24e78.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

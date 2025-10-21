@@ -1,0 +1,5 @@
+[gd_scene load_steps=2 format=3 uid="uid://cfrnd8bov5tu7"]
+
+[ext_resource type="PackedScene" uid="uid://csjvte1p8kiws" path="res://src/assets/Models/FBX format/vehicle-racer-low.fbx" id="1_gu17t"]
+
+[node name="vehicle-racer-low" instance=ExtResource("1_gu17t")]

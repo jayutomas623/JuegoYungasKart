@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dhmn78yghwxya"
+path="res://.godot/imported/track-narrow-straight-skew-left-side.obj-60ad6ff40a23cc6f062b007c03c64b21.mesh"
+
+[deps]
+
+files=["res://.godot/imported/track-narrow-straight-skew-left-side.obj-60ad6ff40a23cc6f062b007c03c64b21.mesh"]
+
+source_file="res://src/assets/Models/OBJ format/track-narrow-straight-skew-left-side.obj"
+dest_files=["res://.godot/imported/track-narrow-straight-skew-left-side.obj-60ad6ff40a23cc6f062b007c03c64b21.mesh", "res://.godot/imported/track-narrow-straight-skew-left-side.obj-60ad6ff40a23cc6f062b007c03c64b21.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false
