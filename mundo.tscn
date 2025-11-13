@@ -1,7 +1,6 @@
-[gd_scene load_steps=9 format=3 uid="uid://b42nncbe04t61"]
+[gd_scene load_steps=8 format=3 uid="uid://b42nncbe04t61"]
 
 [ext_resource type="PackedScene" uid="uid://cm4qp30j2b3iu" path="res://auto.tscn" id="1_6ba58"]
-[ext_resource type="PackedScene" uid="uid://cyjcra1ldce2x" path="res://src/assets/Models/FBX format/gate.fbx" id="2_lgngo"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_lgngo"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -51,18 +50,3 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1012316, 0)
 [node name="Camera3D" type="Camera3D" parent="."]
 transform = Transform3D(0.14780878, -0.35039935, 0.92486376, 0, 0.9351352, 0.35429087, -0.989016, -0.0523673, 0.1382212, 11.084045, 3.7425613, 4.0101852)
 fov = 96.19559
-
-[node name="gate" parent="." instance=ExtResource("2_lgngo")]
-transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0.7336769, 0.5234299, 7.589244)
-
-[node name="gate2" parent="." instance=ExtResource("2_lgngo")]
-transform = Transform3D(1.442892, 0, -1.3849415, 0, 2, 0, 1.3849415, 0, 1.442892, -3.9334478, 0.5234299, 16.227324)
-
-[node name="gate3" parent="." instance=ExtResource("2_lgngo")]
-transform = Transform3D(-1.2529631, 0, -1.5588726, 0, 2, 0, 1.5588726, 0, -1.2529631, -13.455805, 0.5234299, 16.192038)
-
-[node name="gate4" parent="." instance=ExtResource("2_lgngo")]
-transform = Transform3D(-1.9986541, 0, 0.07335743, 0, 2, 0, -0.07335743, 0, -1.9986541, -13.455805, 0.5234299, 3.1779633)
-
-[node name="gate5" parent="." instance=ExtResource("2_lgngo")]
-transform = Transform3D(-1.3465409, 0, 1.4787924, 0, 2, 0, -1.4787924, 0, -1.3465409, -4.8245344, 0.5234299, -1.460504)
